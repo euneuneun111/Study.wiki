@@ -16,3 +16,6 @@ https://www.oracle.com/database/sqldeveloper/technologies/download/
 https://www.jetbrains.com/ko-kr/pycharm/download/?section=windows
 * 파이썬 기본 설치
 https://www.python.org/downloads/release/python-3126/
+
+
+nimicosara@naver.com
