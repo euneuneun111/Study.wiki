@@ -1,2 +1,14 @@
 ## HTML
+[종합 정리 - 주석 포함](https://github.com/euneuneun111/Study/blob/euneuneun111-html-1/practice/write%20or%20test.html)
+
 * 1. [px 글자 굵기 비교](https://github.com/euneuneun111/Study/blob/euneuneun111-html-1/practice/bold.html)
+* 2. [텍스트 색상 지정](https://github.com/euneuneun111/Study/blob/euneuneun111-html-1/practice/color.html)
+* 3. [리스트](https://github.com/euneuneun111/Study/blob/euneuneun111-html-1/practice/gogo.html)
+* 4. [리스트 설정](https://github.com/euneuneun111/Study/blob/euneuneun111-html-1/practice/etc_list_structure.html)
+* 5. [이력서](https://github.com/euneuneun111/Study/blob/euneuneun111-html-1/practice/homework.html)
+* 6. [자기소개서](https://github.com/euneuneun111/Study/blob/euneuneun111-html-1/practice/presentaion.html)
+* 7. [알바 지원 레이아웃](https://github.com/euneuneun111/Study/blob/euneuneun111-html-1/practice/quiz02.html)
+
+
+
+
