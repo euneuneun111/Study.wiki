@@ -8,6 +8,8 @@
 * 5. [이력서](https://github.com/euneuneun111/Study/blob/euneuneun111-html-1/practice/homework.html)
 * 6. [자기소개서](https://github.com/euneuneun111/Study/blob/euneuneun111-html-1/practice/presentaion.html)
 * 7. [알바 지원 레이아웃](https://github.com/euneuneun111/Study/blob/euneuneun111-html-1/practice/quiz02.html)
+* 8. [배경화면 이미지 레이아웃](https://github.com/euneuneun111/Study/blob/euneuneun111-html-1/practice/background_image.html)
+
 
 
 
