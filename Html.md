@@ -12,6 +12,8 @@
 * 9. [배경화면, 이미지 태그 비교](https://github.com/euneuneun111/Study/blob/euneuneun111-html-1/practice/back_vs_img.html)
 * 10. [레이아웃 고정](https://github.com/euneuneun111/Study/blob/euneuneun111-html-1/practice/background_attachment.html)
 * 11. [폰트 클릭](https://github.com/euneuneun111/Study/blob/euneuneun111-html-1/practice/font_click.html)
+* 12. [왼쪽/오른쪽 정렬된 메뉴 리스트](https://github.com/euneuneun111/Study/blob/euneuneun111-html-1/practice/left-right-list.html)
+
 
 
 
