@@ -13,6 +13,8 @@
 * 10. [레이아웃 고정](https://github.com/euneuneun111/Study/blob/euneuneun111-html-1/practice/background_attachment.html)
 * 11. [폰트 클릭](https://github.com/euneuneun111/Study/blob/euneuneun111-html-1/practice/font_click.html)
 * 12. [왼쪽/오른쪽 정렬된 메뉴 리스트](https://github.com/euneuneun111/Study/blob/euneuneun111-html-1/practice/left-right-list.html)
+* 13. [Flexbox 정렬과 호버 스타일](https://github.com/euneuneun111/Study/blob/euneuneun111-html-1/practice/flex.html)
+
 
 
 
