@@ -15,7 +15,8 @@
 * 12. [왼쪽/오른쪽 정렬된 메뉴 리스트](https://github.com/euneuneun111/Study/blob/euneuneun111-html-1/practice/left-right-list.html)
 * 13. [Flexbox 정렬과 호버 스타일](https://github.com/euneuneun111/Study/blob/euneuneun111-html-1/practice/flex.html)
 * 14. [웹 기능 관리사 실습](https://github.com/euneuneun111/Study/tree/euneuneun111-html-1/practice/%EC%88%98%ED%97%98%EC%9E%90%20%EC%A0%9C%EA%B3%B5%20%ED%8C%8C%EC%9D%BC)
-
+* 15. [실습2 HTML](https://github.com/euneuneun111/Study/blob/euneuneun111-html-1/practice/%EC%8B%A4%EC%8A%B5%201/index.html)
+* 16. [실습2 CSS](https://github.com/euneuneun111/Study/blob/euneuneun111-html-1/practice/%EC%8B%A4%EC%8A%B5%201/css/style.css)
 
 
 
