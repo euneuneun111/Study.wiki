@@ -16,7 +16,9 @@ https://www.oracle.com/database/sqldeveloper/technologies/download/
 https://www.jetbrains.com/ko-kr/pycharm/download/?section=windows
 * 파이썬 기본 설치
 https://www.python.org/downloads/release/python-3126/
-* Handlebars 템플릿 엔진 api 사용 npm 설치 - https://handlebarsjs.com/guide/installation/
+* Handlebars 템플릿 엔진 api 사용  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/handlebars.js/4.7.8/handlebars.min.js"></script>
+
 
 
 nimicosara@naver.com
