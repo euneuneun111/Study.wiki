@@ -16,8 +16,9 @@
 
 ## 객체
 * 1. [카드 클래스 - 정적(static) 멤버와 인스턴스 멤버](https://github.com/euneuneun111/Study/blob/DW-JAVA/classes/Card.java)
-* 2. [카드 실행 클래스 - 카드 정보와 static 변수 실습](https://github.com/euneuneun111/Study/blob/DW-JAVA/classes/Card_Main.java)
-
+* 2. [카드 실행 클래스 - 카드 정보와 static 변수](https://github.com/euneuneun111/Study/blob/DW-JAVA/classes/Card_Main.java)
+* 3. [사인(sin) 함수 호출 - static과 인스턴스 메서드 비교](https://github.com/euneuneun111/Study/edit/DW-JAVA/classes/Sin.java)
+* 4. [Math 클래스와 사용자 정의 Sin 클래스 사용](https://github.com/euneuneun111/Study/edit/DW-JAVA/classes/Sin.java)
 
 ## 구조체
 
