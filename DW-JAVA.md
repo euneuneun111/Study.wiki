@@ -26,8 +26,9 @@
 * 1. [생성자 오버로딩과 this()](https://github.com/euneuneun111/Study/blob/DW-JAVA/constructor/Ex01.java)
 * 2. [Ex01 객체 생성과 필드 값 출력](https://github.com/euneuneun111/Study/blob/DW-JAVA/constructor/Ex01_Main.java)
 
-
 ## 메소드
+* 1. [사칙연산 메소드 - 계산기](https://github.com/euneuneun111/Study/blob/DW-JAVA/method/Calculator.java)
+* 2. [매개변수 없는 나눗셈 메서드](https://github.com/euneuneun111/Study/blob/DW-JAVA/method/Method02.java)
 
 ## 퀴즈
 
