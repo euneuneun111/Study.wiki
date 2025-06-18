@@ -29,6 +29,8 @@
 ## 메소드
 * 1. [사칙연산 메소드 - 계산기](https://github.com/euneuneun111/Study/blob/DW-JAVA/method/Calculator.java)
 * 2. [매개변수 없는 나눗셈 메서드](https://github.com/euneuneun111/Study/blob/DW-JAVA/method/Method02.java)
+* 3. [메서드 오버로딩으로 다양한 합계 구하기](https://github.com/euneuneun111/Study/blob/DW-JAVA/method/Method06.java)
+
 
 ## 퀴즈
 
