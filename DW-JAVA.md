@@ -22,7 +22,10 @@
 * 5. [(Person) 클래스](https://github.com/euneuneun111/Study/blob/DW-JAVA/classes/Person.java)
 * 6. [Person 객체 생성과 참조 변수 할당](https://github.com/euneuneun111/Study/blob/DW-JAVA/classes/Person_Main.java)
 
-## 구조체
+## 생성자
+* 1. [생성자 오버로딩과 this()](https://github.com/euneuneun111/Study/blob/DW-JAVA/constructor/Ex01.java)
+* 2. [Ex01 객체 생성과 필드 값 출력](https://github.com/euneuneun111/Study/blob/DW-JAVA/constructor/Ex01_Main.java)
+
 
 ## 메소드
 
