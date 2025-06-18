@@ -1,5 +1,12 @@
 ## 기초
-* 1. [Hello world](https://github.com/micosara/DW_503_04/blob/master/test/src/test/Test.java)
+* 1. [Hello world 출력](https://github.com/euneuneun111/Study/blob/DW-JAVA/test/Test.java)
+* 2. [정수형 변수](https://github.com/euneuneun111/Study/blob/DW-JAVA/test/Datatype01.java)
+* 3. [실수형 변수](https://github.com/euneuneun111/Study/blob/DW-JAVA/test/Datatype02.java)
+* 4. [문자형 변수](https://github.com/euneuneun111/Study/blob/DW-JAVA/test/Datatype03.java)
+* 5. [상수와 변수의 차이 및 출력](https://github.com/euneuneun111/Study/blob/DW-JAVA/test/Exam01.java)
+* 6. [메소드 호출](https://github.com/euneuneun111/Study/blob/DW-JAVA/test/Method_ex.java)
+* 7. [형변환(casting)과 나눗셈/나머지 연산](https://github.com/euneuneun111/Study/blob/DW-JAVA/test/Operator01.java)
+* 8. [형 변환에 의한 오버플로우와 값 손실](https://github.com/euneuneun111/Study/blob/DW-JAVA/test/Casting.java)
 
 ## 배열
 
