@@ -12,7 +12,7 @@
 * 1. [로또 번호 무작위 추출](https://github.com/euneuneun111/Study/blob/DW-JAVA/array/Array_EX.java)
 * 2. [2차원 배열에 순차적으로 숫자 채우기](https://github.com/euneuneun111/Study/blob/DW-JAVA/array/Array_EX2.java)
 * 3. [문자열 배열 선언 및 활용](https://github.com/euneuneun111/Study/blob/DW-JAVA/array/Array_String.java)
-
+* 4. [문자열 비교 - == vs .equals() 차이](https://github.com/euneuneun111/Study/blob/DW-JAVA/array/Example05.java)
 
 ## 객체
 
