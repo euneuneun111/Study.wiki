@@ -15,6 +15,9 @@
 * 4. [문자열 비교 - == vs .equals() 차이](https://github.com/euneuneun111/Study/blob/DW-JAVA/array/Example05.java)
 
 ## 객체
+* 1. [카드 클래스 - 정적(static) 멤버와 인스턴스 멤버](https://github.com/euneuneun111/Study/blob/DW-JAVA/classes/Card.java)
+* 2. [카드 실행 클래스 - 카드 정보와 static 변수 실습](https://github.com/euneuneun111/Study/blob/DW-JAVA/classes/Card_Main.java)
+
 
 ## 구조체
 
