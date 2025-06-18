@@ -33,8 +33,9 @@
 
 ## 퀴즈
 * 1. [별 피라미드 출력 - for문](https://github.com/euneuneun111/Study/blob/DW-JAVA/quiz/Quiz01.java)
-* 2. [구구단 출력 (범위 지정)](https://github.com/euneuneun111/Study/blob/DW-JAVA/quiz/Gugudan.java)
-* 3. [구구단 실행](https://github.com/euneuneun111/Study/blob/DW-JAVA/quiz/Gugudan_Main.java)
+* 2. [숫자 밎히기 - 업다운 게임](https://github.com/euneuneun111/Study/blob/DW-JAVA/quiz/Quiz_UpDown.java)
+* 3. [구구단 출력 (범위 지정)](https://github.com/euneuneun111/Study/blob/DW-JAVA/quiz/Gugudan.java)
+* 4. [구구단 실행](https://github.com/euneuneun111/Study/blob/DW-JAVA/quiz/Gugudan_Main.java)
 
 
 
