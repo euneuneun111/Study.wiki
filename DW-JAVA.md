@@ -19,6 +19,8 @@
 * 2. [카드 실행 클래스 - 카드 정보와 static 변수](https://github.com/euneuneun111/Study/blob/DW-JAVA/classes/Card_Main.java)
 * 3. [사인(sin) 함수 호출 - static과 인스턴스 메서드 비교](https://github.com/euneuneun111/Study/edit/DW-JAVA/classes/Sin.java)
 * 4. [Math 클래스와 사용자 정의 Sin 클래스 사용](https://github.com/euneuneun111/Study/edit/DW-JAVA/classes/Sin.java)
+* 5. [(Person) 클래스](https://github.com/euneuneun111/Study/blob/DW-JAVA/classes/Person.java)
+* 6. [Person 객체 생성과 참조 변수 할당](https://github.com/euneuneun111/Study/blob/DW-JAVA/classes/Person_Main.java)
 
 ## 구조체
 
