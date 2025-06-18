@@ -32,8 +32,9 @@
 * 3. [메서드 오버로딩으로 다양한 합계 구하기](https://github.com/euneuneun111/Study/blob/DW-JAVA/method/Method06.java)
 
 ## 퀴즈
-* 1. [구구단 출력 (범위 지정)](https://github.com/euneuneun111/Study/blob/DW-JAVA/quiz/Gugudan.java)
-* 2. [구구단 실행](https://github.com/euneuneun111/Study/blob/DW-JAVA/quiz/Gugudan_Main.java)
+* 1. [별 피라미드 출력 - for문](https://github.com/euneuneun111/Study/blob/DW-JAVA/quiz/Quiz01.java)
+* 2. [구구단 출력 (범위 지정)](https://github.com/euneuneun111/Study/blob/DW-JAVA/quiz/Gugudan.java)
+* 3. [구구단 실행](https://github.com/euneuneun111/Study/blob/DW-JAVA/quiz/Gugudan_Main.java)
 
 
 
